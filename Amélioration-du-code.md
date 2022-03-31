@@ -5,9 +5,9 @@
 <a href="#correction-des-bugs">Correction des bugs</a>
 <ul>
 <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code> - Faute de frappe</a></li>
-* 
-<li><a href="#storejs---save---cr%c3%a9ation-des-id"><code>store.js - save()</code> - Création des ID</a></li>
-<li><a href="#storejs---save---cr%c3%a9ation-des-id"><code>store.js - save()</code> - Création des ID</a></li>
+<li><a href="#storejs---save---création-des-id"><code>store.js - save()</code> - Création des ID</a></li>
+<li><a href="#indexhtml---Correction du bug qui empêchait le 'Toggle All' au clic sur la flèche du champ de saisie"><code>index.html - id="toggle-all"</code> - Il manquait un id à la checkbox située à gauche du champ de saisie principal</a></li>
+<li><a href="#assets---Ajout d'un favicon pour ne plus avoir d'erreur 404"><code>favicon.ico</code> - Les navigateurs cherchent par défaut un fichier favicon.ico à la racine du site si aucun favicon n'est mentionné dans les meta du site. Cela implique dont une erreur 404.</a></li>
 </ul>
 </li>
 <li>
