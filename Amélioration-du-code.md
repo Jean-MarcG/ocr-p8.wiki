@@ -1,9 +1,7 @@
 <p>Liste des différentes améliorations apportées au code de l'application :</p>
 
-<ul>
-<li>
 <a href="#correction-des-bugs">Correction des bugs</a>
-</li>
+
 <ul>
 <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code> </a>- Faute de frappe</li>
 <li><a href="#storejs---save---création-des-id"><code>store.js - save()</code></a> - Création des ID</li>
