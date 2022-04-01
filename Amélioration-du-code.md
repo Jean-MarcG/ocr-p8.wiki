@@ -181,7 +181,7 @@ removeItem(id) {
 
 <h4>
 <a id="user-content-des-conditions-améliorées" class="anchor" href="#des-conditions-améliorées"></a>Des conditions améliorées</h4>
-<p>Les cas suivant présentent une amélioration de la syntaxe du code. Au lieu d'utiliser une condition pour effectuer un simple <code>return</code>, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.</p>
+<p>Le cas suivant présente une amélioration de la syntaxe du code. Au lieu d'utiliser une condition pour effectuer un simple <code>return</code>, nous allons utiliser une condition dans tous le code. C'est une manière plus logique de faire.</p>
 <h5>
 <a id="user-content-controllerjs---additem-86" class="anchor" href="#controllerjs---additem-86"></a><code>controller.js - addItem()</code> #86</h5>
 <p>Code initial :</p>
