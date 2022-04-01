@@ -13,7 +13,7 @@
 <a href="#simplification-du-code">Simplification du code</a>
 
 <h2><a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs"</a>Correction des bugs</h2>
-<h3><a id="user-content-controllerjs---additem---faute-de-frappe" class="anchor" href="#controllerjs---additem---faute-de-frappe" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
+<h3><a id="user-content-controllerjs---additem---faute-de-frappe" class="anchor" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
 
 <p>Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode <code>addItem()</code> (<code>adddItem()</code>). Ce bug empêchait tout simplement la création de nouvelles tâches.</p>
 
