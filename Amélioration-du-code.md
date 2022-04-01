@@ -1,6 +1,48 @@
 <p>Liste des différentes améliorations apportées au code de l'application :</p>
 
-<h2><a href="#correction-des-bugs">Correction des bugs</a></h2>
+<ul>
+    <li>
+    <a href="#correction-des-bugs">Correction des bugs</a>
+    <ul>
+        <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code> - Faute de frappe</a></li>
+        <li><a href="#storejs---save---cr%c3%a9ation-des-id"><code>store.js - save()</code> - Création des ID</a></li>
+    </ul>
+    </li>
+<li>
+<a href="#simplification-du-code">Simplification du code</a>
+<ul>
+<li>
+<a href="#suppression-code-inutile">Suppression code inutile</a>
+<ul>
+<li>
+<a href="#une-boucle-inutile">Une boucle inutile</a>
+<ul>
+<li><a href="#controllerjs---removeitem-157"><code>controller.js - removeItem()</code> #157</a></li>
+</ul>
+</li>
+<li>
+<a href="#des-conditions-am%c3%a9lior%c3%a9es">Des conditions améliorées</a>
+<ul>
+<li><a href="#controllerjs---additem-86"><code>controller.js - addItem()</code> #86</a></li>
+<li><a href="#storejs---find-36"><code>store.js - find()</code> #36</a></li>
+<li><a href="#viewjs---elementcomplete-60"><code>view.js - _elementComplete()</code> #60</a></li>
+<li><a href="#viewjs---edititem-80"><code>view.js - _editItem()</code> #80</a></li>
+<li><a href="#viewjs---edititemdone-101"><code>view.js - _editItemDone()</code> #101</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="#refactorisation-de-la-m%c3%a9thode-bind">Refactorisation de la méthode <code>bind()</code></a>
+<ul>
+<li><a href="#viewjs---bind-214"><code>view.js - bind()</code> #214</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+
 
 <ul>
 <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code></a>- Faute de frappe</li>
@@ -45,32 +87,43 @@ Controller.prototype.addItem = function (title) {
 
 <p>Voici la méthode save, améliorée :</p>
 
-```
-save(updateData, callback, id) {
-    var data = JSON.parse(localStorage[this._dbName]);
-    var todos = data.todos;
-    callback = callback || function() {};
+```javascript
+Store.prototype.save = function (updateData, callback, id) {
+  var data = JSON.parse(localStorage[this._dbName]);
+  var todos = data.todos;
 
-    // Si un ID a été renseigné, trouver l'item et mettre à jour chaque propriété
-    if (id) {
-        for (var i = 0; i < todos.length; i++) {
-            if (todos[i].id === id) {
-                for (var key in updateData) {
-                    todos[i][key] = updateData[key];
-                }
-                break;
-            }
+  callback = callback || function () {};
+
+  // Generate an ID
+  var newId = Date.now();
+  // var charset = "0123456789";
+
+  // for (var i = 0; i < 6; i++) {
+  // 	newId += charset.charAt(Math.floor(Math.random() * charset.length));
+  // }
+
+  // If an ID was actually given, find the item and update each property
+  if (id) {
+    for (var i = 0; i < todos.length; i++) {
+      if (todos[i].id === id) {
+        for (var key in updateData) {
+          todos[i][key] = updateData[key];
         }
-        localStorage[this._dbName] = JSON.stringify(data);
-        callback.call(this, todos);
-    } else {
-        // Assigner un ID
-        updateData.id = Date.now();
-        todos.push(updateData);
-        localStorage[this._dbName] = JSON.stringify(data);
-        callback.call(this, [updateData]);
+        break;
+      }
     }
-}
+
+    localStorage[this._dbName] = JSON.stringify(data);
+    callback.call(this, todos);
+  } else {
+    // Assign an ID
+    updateData.id = parseInt(newId);
+
+    todos.push(updateData);
+    localStorage[this._dbName] = JSON.stringify(data);
+    callback.call(this, [updateData]);
+  }
+};
 ```
 
 <h2><a id="user-content-simplification-du-code" class="anchor" href="#simplification-du-code"></a>Simplification du code</h2>
