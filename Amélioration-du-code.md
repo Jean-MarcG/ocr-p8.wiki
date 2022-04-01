@@ -2,7 +2,6 @@
 
 <h2><a href="#correction-des-bugs">Correction des bugs</a></h2>
 
-
 <ul>
 <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code></a>- Faute de frappe</li>
 <li><a href="#storejs---save---création-des-id"><code>store.js - save()</code></a>- Création des ID</li>
@@ -14,34 +13,35 @@
 <a href="#simplification-du-code">Simplification du code</a>
 
 <h2>
-<a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs">Correction des bugs</a>
+<a id="user-content-correction-des-bugs" href="#correction-des-bugs">Correction des bugs</a>
 </h2>
 
-<h3><a id="user-content-controllerjs---additem---faute-de-frappe" class="anchor" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
+<h3><a id="user-content-controllerjs---additem---faute-de-frappe" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
 
 <p>Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode <code>addItem()</code> (<code>adddItem()</code>). Ce bug empêchait tout simplement la création de nouvelles tâches.</p>
 
 ```javascript
-Controller.prototype.addItem = function (title) { // avant : adddItem
-	var self = this;
+Controller.prototype.addItem = function (title) {
+  // avant : adddItem
+  var self = this;
 
-	if (title.trim() === '') {
-		return;
-	}
+  if (title.trim() === "") {
+    return;
+  }
 
-	self.model.create(title, function () {
-		self.view.render('clearNewTodo');
-		self._filter(true);
-	});
+  self.model.create(title, function () {
+    self.view.render("clearNewTodo");
+    self._filter(true);
+  });
 };
 ```
 
 <h3>
-<a id="user-content-storejs---save---création-des-id" class="anchor" href="#storejs---save---cr%C3%A9ation-des-id"</a><code>store.js - save()</code> - Création des ID</h3>
+<a id="user-content-storejs---save---création-des-id" class="anchor" href="#storejs---save---cr%C3%A9ation-des-id"></a><code>store.js - save()</code> - Création des ID</h3>
 
 <p>La création des ID n'est pas un bug mais pourrait le devenir car la façon de créer l'identifiant ne le rend pas unique. Et si deux identifiants étaient amenés à être identique, il y aurait un bug.</p>
 
-<p>Pour corriger celà, il est possible d'utiliser une méthode basée sur la génération de date. On utilisera ici la méthode <code>Date.now()</code> qui renvoie le nombre de millisecondes écoulées depuis le 1er Janvier 1970. Cet identifiant est donc unique !</p>
+<p>Pour corriger cela, il est possible d'utiliser une méthode basée sur la génération de date. On utilisera ici la méthode <code>Date.now()</code> qui renvoie le nombre de millisecondes écoulées depuis le 1er Janvier 1970. Cet identifiant est donc unique !</p>
 
 <p>Voici la méthode save, améliorée :</p>
 
@@ -72,6 +72,3 @@ save(updateData, callback, id) {
     }
 }
 ```
-
-
-
