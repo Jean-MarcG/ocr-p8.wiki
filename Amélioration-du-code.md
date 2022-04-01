@@ -1,6 +1,6 @@
 <p>Liste des différentes améliorations apportées au code de l'application :</p>
 
-<a href="#correction-des-bugs">Correction des bugs</a>
+<h2><a href="#correction-des-bugs">Correction des bugs</a></h2>
 
 
 <ul>
@@ -13,13 +13,15 @@
 
 <a href="#simplification-du-code">Simplification du code</a>
 
-<h2><a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs">Correction des bugs</a></h2>
+<h2>
+<a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs">Correction des bugs</a>
+</h2>
 
 <h3><a id="user-content-controllerjs---additem---faute-de-frappe" class="anchor" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
 
 <p>Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode <code>addItem()</code> (<code>adddItem()</code>). Ce bug empêchait tout simplement la création de nouvelles tâches.</p>
 
-```
+```javascript
 Controller.prototype.addItem = function (title) { // avant : adddItem
 	var self = this;
 
@@ -43,7 +45,7 @@ Controller.prototype.addItem = function (title) { // avant : adddItem
 
 <p>Voici la méthode save, améliorée :</p>
 
-```
+```javascript
 save(updateData, callback, id) {
     var data = JSON.parse(localStorage[this._dbName]);
     var todos = data.todos;
