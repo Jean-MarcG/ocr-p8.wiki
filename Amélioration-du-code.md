@@ -2,6 +2,7 @@
 
 <a href="#correction-des-bugs">Correction des bugs</a>
 
+
 <ul>
 <li><a href="#controllerjs---additem---faute-de-frappe"><code>controller.js - addItem()</code></a>- Faute de frappe</li>
 <li><a href="#storejs---save---création-des-id"><code>store.js - save()</code></a>- Création des ID</li>
@@ -12,7 +13,7 @@
 
 <a href="#simplification-du-code">Simplification du code</a>
 
-<h2><a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs"</a>Correction des bugs</h2>
+<h2><a id="user-content-correction-des-bugs" class="anchor" href="#correction-des-bugs">Correction des bugs</a></h2>
 
 <h3><a id="user-content-controllerjs---additem---faute-de-frappe" class="anchor" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
 
