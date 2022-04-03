@@ -13,7 +13,52 @@
 <p>Toutes les tâches que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos tâches lorsque vous revenez !</p>
 
 <h2 id="user-content-ajouter">
-<a id="user-content-ajouter-une-tâche" class="anchor" href="#ajouter-une-t%C3%A2che"></a>Ajouter une tâche</h2>
+<a id="user-content-ajouter-une-tâche" href="#ajouter-une-tâche"></a>Ajouter une tâche</h2>
 <details><summary>Explications en vidéo 📹</summary>
 <p><img src="https://user-images.githubusercontent.com/56036510/161431854-09d60acc-2034-4170-ba5c-1c34bc2c8133.gif" alt="gif-add"></p>
+</details>
+<p>Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.</p>
+<h2 id="user-content-ajouter">
+<a id="user-content-editer-une-tâche" href="#editer-une-tâche"></a>Editer une tâche</h2>
+<details><summary>Explications en vidéo 📹</summary>
+<p><img src="https://user-images.githubusercontent.com/56036510/161432634-fc1ef811-7b67-4abc-84b0-b471ef8bbe4a.gif" alt="gif-add"></p>
+</details>
+<p>Pour editer une tâche, double cliquez sur la tâche et commencez à éditer. Appuyer sur Entrée pour valider.</p>
+
+<h2 id="user-content-supprimer">
+<a id="user-content-supprimer-une-tâche" class="anchor" href="#supprimer-une-tâche"></a>Supprimer une tâche</h2>
+
+<details open=""><summary>Explications en vidéo 📹</summary>
+<p><img src="https://user-images.githubusercontent.com/56036510/161432946-79c01e89-c0fb-4f66-8b0a-602103ec3b58.gif" alt="gif-remove"></p>
+</details>
+
+<p>Pour supprimer une tâche, passez le curseur de la souris sur la tache à supprimer et cliquez sur la croix qui apparait en face de votre tâche.</p>
+
+<p>Attention : l'action de supprimer une tâche est irréversible.</p>
+
+<h2 id="user-content-terminer">
+<a id="user-content-terminer-une-tâche" href="#terminer-une-t%C3%A2che"></a>Terminer une tâche</h2>
+
+<details open=""><summary>Explications en vidéo 📹</summary>
+<p><img src="https://user-images.githubusercontent.com/56036510/161433090-146852f3-1bf4-46c7-9f6e-1e42bf2ff33d.gif" alt="gif-completed"></p>
+</details>
+
+<p>Pour marquer une tâche comme terminée, appuyez sur le rond à gauche de votre tâche. Si tout s'est bien passé, votre tâche se barre et prend un aspect grisé. Le rond quant à lui passe en vert.</p>
+
+<p>Vous pouvez à tout moment revenir en arrière et décocher une tâche si celle-ci n'est finalement pas terminée.</p>
+
+<h2 id="user-content-display-completed">
+<a id="user-content-afficher-toutes-les-tâches-terminées" href="#afficher-toutes-les-tâches-terminées"></a>Afficher toutes les tâches terminées</h2>
+
+<details><summary>Explications en vidéo 📹</summary>
+<p><img src="https://user-images.githubusercontent.com/56036510/161434259-682d83f9-d856-4d4f-b133-63b8f116729b.gif" alt="gif-display-completed"></p>
+</details>
+
+<p>Pour afficher toutes les tâches que vous avez terminées, appuyez sur l'onglet Completed. Vous y verrez toutes vos tâches terminées.</p>
+
+<h2 id="user-content-display-active">
+<a id="user-content-afficher-toutes-les-tâches-actives" href="#afficher-toutes-les-t%C3%A2ches-actives"></a>Afficher toutes les tâches actives</h2>
+
+<details><summary>Explications en vidéo 📹</summary>
+<p><img src="screenshots/toggle_active_todos.gif" alt="gif-display-active"></p>
 </details>
