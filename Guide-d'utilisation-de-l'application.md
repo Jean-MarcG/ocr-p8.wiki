@@ -60,5 +60,5 @@
 <a id="user-content-afficher-toutes-les-tâches-actives" href="#afficher-toutes-les-t%C3%A2ches-actives"></a>Afficher toutes les tâches actives</h2>
 
 <details><summary>Explications en vidéo 📹</summary>
-<p><img src="screenshots/toggle_active_todos.gif" alt="gif-display-active"></p>
+<p><img src="https://user-images.githubusercontent.com/56036510/161434484-8e79aa61-b9bd-4a8d-b0d1-15fbdd1a717e.gif" alt="gif-display-active"></p>
 </details>
