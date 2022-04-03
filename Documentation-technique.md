@@ -915,9 +915,17 @@ View.prototype.bind = function (event, handler) {
 };
 ```
 
-<h1>
-<a id="user-content-css" href="#css"></a>CSS</h1>
-<h2>
-<a id="user-content-indexcss" href="#indexcss"></a>index.css</h2>
+<h1><a id="user-content-css" href="#css"></a>CSS</h1>
+<h2><a id="user-content-indexcss" href="#indexcss"></a>index.css</h2>
 <p>Feuille de style de l'application.</p>
+
+<h1><a id="user-content-node-modules" href="#node-modules"></a>NODE MODULES</h1>
+<h2><a id="user-content-node-modules" href="#node-modules"></a>node_modules</h2>
+<p>Contient le framework de test Jasmine et ses dépendances</p>
+
+<h1><a id="user-content-test" href="#test"></a>TEST</h1>
+<h2><a id="user-content-test" href="#test"></a>test</h2>
+<p>Contient les tests Jasmine.</p>
+<p><code>ControllerSpec.js </code>: Ce fichier contient les tests Jasmine pour chaque méthode que nous utilisons.</p>
+<p><code>SpecRunner.html : </code>: Permet l'affichage html des résultats de tests Jasmine.</p>
 
