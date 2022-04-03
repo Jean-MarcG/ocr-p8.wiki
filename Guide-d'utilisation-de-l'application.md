@@ -28,7 +28,7 @@
 <h2 id="user-content-supprimer">
 <a id="user-content-supprimer-une-tâche" class="anchor" href="#supprimer-une-tâche"></a>Supprimer une tâche</h2>
 
-<details open=""><summary>Explications en vidéo 📹</summary>
+<details><summary>Explications en vidéo 📹</summary>
 <p><img src="https://user-images.githubusercontent.com/56036510/161432946-79c01e89-c0fb-4f66-8b0a-602103ec3b58.gif" alt="gif-remove"></p>
 </details>
 
@@ -39,7 +39,7 @@
 <h2 id="user-content-terminer">
 <a id="user-content-terminer-une-tâche" href="#terminer-une-t%C3%A2che"></a>Terminer une tâche</h2>
 
-<details open=""><summary>Explications en vidéo 📹</summary>
+<details><summary>Explications en vidéo 📹</summary>
 <p><img src="https://user-images.githubusercontent.com/56036510/161433090-146852f3-1bf4-46c7-9f6e-1e42bf2ff33d.gif" alt="gif-completed"></p>
 </details>
 
@@ -57,8 +57,21 @@
 <p>Pour afficher toutes les tâches que vous avez terminées, appuyez sur l'onglet Completed. Vous y verrez toutes vos tâches terminées.</p>
 
 <h2 id="user-content-display-active">
-<a id="user-content-afficher-toutes-les-tâches-actives" href="#afficher-toutes-les-t%C3%A2ches-actives"></a>Afficher toutes les tâches actives</h2>
+<a id="user-content-afficher-toutes-les-tâches-actives" href="#afficher-toutes-les-tâches-actives"></a>Afficher toutes les tâches actives</h2>
 
 <details><summary>Explications en vidéo 📹</summary>
 <p><img src="https://user-images.githubusercontent.com/56036510/161434484-8e79aa61-b9bd-4a8d-b0d1-15fbdd1a717e.gif" alt="gif-display-active"></p>
 </details>
+
+<p>Pour afficher toutes les tâches encore actives, appuyez sur l'onglet Active. Vous y verrez toutes vos tâches actives.</p>
+
+<h2 id="user-content-remove-completed">
+<a id="user-content-supprimer-toutes-les-tâches-terminées" href="#supprimer-toutes-les-tâches"></a>Supprimer toutes les tâches terminées</h2>
+
+<details><summary>Explications en vidéo 📹</summary>
+<p><img src="https://user-images.githubusercontent.com/56036510/161434847-46db1837-3aad-4bad-b148-1bb36b7f274b.gif" alt="gif-remove-completed"></p>
+</details>
+
+<p>Pour supprimer toutes les tâches terminées, cliquez sur Clear completed.</p>
+
+<p>Attention : cette action est irréversible.</p>
