@@ -11,6 +11,7 @@
 <a id="user-content-appjs" href="#appjs"></a>app.js</h2>
 <p>Permet d'instancier l'application avec la classe <code>Todo</code>.
 On y instancie dans les arguments de son constructeur les classes nécessaires à son fonctionnement.</p>
+
 ```javascript
 function Todo(name) {
     this.storage = new app.Store(name);
