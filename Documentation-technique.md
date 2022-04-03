@@ -11,6 +11,15 @@
 <a id="user-content-appjs" href="#appjs"></a>app.js</h2>
 <p>Permet d'instancier l'application avec la classe <code>Todo</code>.
 On y instancie dans les arguments de son constructeur les classes nécessaires à son fonctionnement.</p>
+```javascript
+function Todo(name) {
+    this.storage = new app.Store(name);
+    this.model = new app.Model(this.storage);
+    this.template = new app.Template();
+    this.view = new app.View(this.template);
+    this.controller = new app.Controller(this.model, this.view);
+}
+```
 <p><code>setView()</code>: Permet de changer la vue en fonction de l'adresse actuelle.</p>
 <h2>
 <a id="user-content-helpersjs" href="#helpersjs"></a>helpers.js</h2>
