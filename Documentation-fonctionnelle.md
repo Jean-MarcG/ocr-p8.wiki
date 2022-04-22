@@ -4,6 +4,7 @@
 <p>Avec cette application, vous pourrez :</p>
 <ul>
 <li><a href="#ajouter">Ajouter une tâche</a></li>
+<li><a href="#editer">Editer une tâche</a></li>
 <li><a href="#supprimer">Supprimer une tâche</a></li>
 <li><a href="#terminer">Terminer une tâche</a></li>
 <li><a href="#display-completed">Afficher toutes les tâches terminées</a></li>
