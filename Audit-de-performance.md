@@ -167,16 +167,19 @@ Les éléments <code>frame</code> ou <code>iframe</code> n'ont pas de titre => a
 <h2>
 <h2 id="user-content-conclusions">
 <a id="user-content-conclusions" href="#conclusions"></a>Conclusions</h2>
-<p>Nos résultats nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour cela, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).</p>
+<p>Nos résultats ainsi que les comptes rendu de l'outil "Audits" de Google nous permettent de montrer que le site todolistme.net est beaucoup moins performant que notre application. Néanmoins, tous les résultats présentés ici sont à nuancer car la pub présente sur le site todolistme.net joue un rôle important sur la performance du site. Pour cela, nous avons réaliser deux tests sur le site todolistme.net : avec et sans pub (à l'aide d'un bloqueur de publicité).</p>
 <p>Les résultats sont ici logiques : le chargement de la page est beaucoup plus rapide sur le site quand les pubs ne sont pas chargées.</p>
-<p>Dans le cas d'une application légère comme la Todos, cela n'impacte pas forcément le chargement du DOM et de l'application. Néanmoins, sur une application complexe, cela peut s'avérer contraignant pour exécuter des requêtes en fonction du comportement des utilisateurs.</p>
+<p>Au niveau de nos résultats, nous avons observé que le chargement total des ressources étaient "infini" quand le site chargeait les pubs. Cela est du au fait que la publicité n'est pas bien optimisée.</p>
+<p>Dans le cas d'une application légère comme la todolist, cela n'impacte pas forcément le chargement du DOM et de l'application. Néanmoins, sur une application complexe, cela peut s'avérer contraignant pour exécuter des requêtes en fonction du comportement des utilisateurs.</p>
 <h3>
-<a id="user-content-todolistmenet-sans-pub-vs-todos" href="#todolistmenet-sans-pub-vs-todos"></a>todolistme.net (sans pub) vs. todos</h3>
+<a id="user-content-todolistmenet-sans-pub-vs-todolistapp" href="#todolistmenet-sans-pub-vs-todolistapp"></a>todolistme.net (sans pub) vs. todolistapp</h3>
+<p>Au vu de nos résultats, il était plus logique de comparer nos deux applications en bloquant la publicité sur todolistme.net, afin de se rapprocher au maximum du comportement actuel de notre application.</p>
 <p>Au vu de nos résultats, il était plus logique de comparer nos deux applications en bloquant la publicité sur todolistme.net, afin de se rapprocher au maximum du comportement actuel de notre application.</p>
 <h4>
 <a id="user-content-format-des-images" class="anchor" href="#format-des-images"></a>Format des images</h4>
 <p>Le format des images n'est pas bon sur le site todolistme.net. Il faut faire attention à utiliser les bons formats d'image tel que PNG ou JPEG afin de bénéficier d'une meilleur compression des images, et donc d'optimiser le poids des ressources chargées.</p>
-<h4><a id="user-content-traitements-des-sources-js-et-css" class="anchor" href="#traitements-des-sources-js-et-css" ></a>Traitements des sources js et css</h4>
+<h4>
+<a id="user-content-traitements-des-sources-js-et-css" class="anchor" href="#traitements-des-sources-js-et-css" ></a>Traitements des sources js et css</h4>
 <p>D'une application à l'autre, les sources js et css pourraient être optimisées. Pour commencer, le javascript et le css ne sont pas minifiés. Lors du passage en production d'une application, il est essentiel de minifier les fichiers javascript et css afin d'optimiser, une nouvelle fois, le poids des ressources chargées.</p>
 <p>Concrètement la minification d'un fichier permet de supprimer les espaces et les sauts de ligne entre les lignes de code et réduire la longueur des variables. Le code devient incompréhensible, c'est pour cela qu'il faut seulement le faire lorsqu'une application est entièrement fonctionnelle.</p>
 <h4>
@@ -199,7 +202,6 @@ Les éléments <code>frame</code> ou <code>iframe</code> n'ont pas de titre => a
 </ul>
 
 <a id="user-content-todolistmenet--pub-vs-sans-pub" href="#todolistmenet--pub-vs-sans-pub"></a>todolistme.net : pub vs sans pub</h3>
-
 <h2>
 <a id="user-content-améliorations-possible-de-notre-application" href="améliorations-possible-de-notre-application"></a>Améliorations possible de notre application</h2>
 <p>Notre application a quelques points qui peuvent encore être améliorés.</p>
