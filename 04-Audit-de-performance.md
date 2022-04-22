@@ -15,7 +15,6 @@
 <img src="https://user-images.githubusercontent.com/56036510/164271788-4f3d864f-2741-4421-85b1-d0b4d86ac2e9.png" alt="technologies utilisées sur le site todolistme.net">
 <h2>
 <a id="user-content-résultats-google-lightouse" href="#r%C3%A9sultats-google-lightouse"></a>Résultats Google Lightouse</h2>
-
 <table role="table">
 <thead>
 <tr>
@@ -27,11 +26,12 @@
 <tbody>
 <tr>
 <td><img src="https://user-images.githubusercontent.com/56036510/164272322-13f196a7-5666-4e56-8b1d-60b2d0a53a56.png" alt="Todolistme.net"></td>
-<td><img src="https://user-images.githubusercontent.com/56036510/164277268-c9442603-a657-49c6-9332-40de47b21003.png" alt="Notre application avant optimisation"></td>
-<td><img src="https://camo.githubusercontent.com/0b74bc4b8cc96424de5b5d087a33dd308f0f6baca3b87d17a2a2832a0b4b0657/68747470733a2f2f692e696d6775722e636f6d2f6375684d6535512e706e67" alt="Notre application après optimisation"></td>
+<td><img src="https://user-images.githubusercontent.com/56036510/164748531-d4fbb72e-57ec-4585-bb1e-6a3be4eadd69.png" alt="Notre application avant optimisation"></td>
+<td><img src="https://user-images.githubusercontent.com/56036510/164748650-7d12eb93-b874-4b0f-b9db-7b2f56a417c5.png" alt="Notre application après optimisation"></td>
 </tr>
 </tbody>
 </table>
+
 <h2>
 <a id="user-content-performance" href="#performance"></a>Performances</h2>
 
@@ -191,9 +191,9 @@ Les éléments <code>frame</code> ou <code>iframe</code> n'ont pas de titre => a
 <p>Cela nous permet d'introduire dans cet audit le concept de gestion des paquets utilisé dans une application. Une fois en production, une application doit toujours être surveillée pour maintenir à jour les versions des librairies js ou css utilisées. C'est déjà le cas sur notre application, qui est construite avec la gestion des dépendances de NodeJS.</p>
 <h4>
 <a id="user-content-webpack-une-amélioration-" class="anchor" href="#webpack-une-am%C3%A9lioration-"></a>Webpack, une amélioration ?</h4>
-<p>Une amélioration possible de notre application serait d'utilisé Webpack, le gestionnaire de module qui nous permettrait de rectifier plusieurs choses sur l'application :</p>
-<ul>
-<li>Minifier le JS et le CSS</li>
+<p>Une amélioration possible de notre application serait d'utilisé Webpack, le gestionnaire de module (module bundler) qui nous permettrait d'optimiser plusieurs choses sur l'application :</p>
+<ul> 
+<li>Minifier le JS et le CSS => optimisation du poids de notre code source et donc contribuer aux bonnes performances de l'application</li>
 <li>Diminuer le nombre de requête dans le fichier index.html</li>
 <li>Pouvoir utiliser le lazyLoading qui permet de charger seulement le code quand on en a besoin (augmentation des performances)</li>
 <li>Avoir un système de cache plus efficace</li>
@@ -201,8 +201,7 @@ Les éléments <code>frame</code> ou <code>iframe</code> n'ont pas de titre => a
 <li>Le code de l'application serait plus maintenable</li>
 </ul>
 
-<a id="user-content-todolistmenet--pub-vs-sans-pub" href="#todolistmenet--pub-vs-sans-pub"></a>todolistme.net : pub vs sans pub</h3>
-<h2>
+
 <a id="user-content-améliorations-possible-de-notre-application" href="améliorations-possible-de-notre-application"></a>Améliorations possible de notre application</h2>
 <p>Notre application a quelques points qui peuvent encore être améliorés.</p>
 <ul>
