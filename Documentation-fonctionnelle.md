@@ -19,7 +19,7 @@
 <p><img src="https://user-images.githubusercontent.com/56036510/161431854-09d60acc-2034-4170-ba5c-1c34bc2c8133.gif" alt="gif-add"></p>
 </details>
 <p>Pour ajouter une tâche il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.</p>
-<h2 id="user-content-ajouter">
+<h2 id="user-content-editer">
 <a id="user-content-editer-une-tâche" href="#editer-une-tâche"></a>Editer une tâche</h2>
 <details><summary>Explications en vidéo 📹</summary>
 <p><img src="https://user-images.githubusercontent.com/56036510/161432634-fc1ef811-7b67-4abc-84b0-b471ef8bbe4a.gif" alt="gif-add"></p>
