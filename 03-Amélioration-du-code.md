@@ -124,10 +124,21 @@ Store.prototype.save = function (updateData, callback, id) {
 };
 ```
 
+<ul>
+<li>
+<a href="https://github.com/Jean-MarcG/ocr-p8/commit/fe27ab684305c1ae3e7352c4f5b2e7d6ed0500d9">Correction du bug qui empêchait le 'Toggle All' au clic sur la flèche du champ de saisie</a> : Il manquait un id à la checkbox située à gauche du champ de saisie principal, ce qui empêchait au bouton de fonctionner correctement.</li>
+<li>
+<a href="https://github.com/Jean-MarcG/ocr-p8/commit/e525ef10a66fc463251b420f75681e898eb62fc3">Ajout d'un favicon pour ne plus avoir d'erreur 404</a> : Les navigateurs cherchent par défaut un fichier <code>favicon.ico</code> à la racine du site si aucun favicon n'est mentionné dans les meta du site. Cela implique dont une erreur 404.</li>
+</ul>
+
 <h2><a id="user-content-simplification-du-code" class="anchor" href="#simplification-du-code"></a>Simplification du code</h2>
 
 <h3><a id="user-content-suppression-code-inutile" class="anchor" href="#suppression-code-inutile"></a>Suppression code inutile</h3>
 <p>Nous avons ici fait des améliorations au niveau de la synthaxe du code. Dans tous les cas, le projet fonctionne mais nos changements améliorent la qualité du code.</p>
+
+<p>
+<a href="https://github.com/Jean-MarcG/ocr-p8/commit/4a32e0388ea0089a590ec7500ce5d7971b681564">learn.json vidé car non utilisé dans le projet et alourdit énormément le chargement</a> : Ce fichier lourd (70 ko !) n'est jamais utilisé et alourdi donc le temps de chargement pour rien. (À noter qu'à la base, le fichier était tout simplement manquant dans l'archive du projet et qu'il a fallu le retrouver pour corriger une erreur et voir ce qu'il faisait. Il se trouve qu'il ne faisait qu'ajouter un header inutile.)</p>
+
 <h4><a id="user-content-des-conditions-améliorées" class="anchor" href="#des-conditions-améliorées"></a>Des conditions améliorées</h4>
 
 <p>L'amélioration ici a été de supprimer la boucle <code>forEach</code> qui servait simplement à afficher un console.log de l'élément supprimé.</p>
@@ -161,20 +172,19 @@ Controller.prototype.removeItem = function (id) {
 <p>Code amélioré :</p>
 
 ```javascript
-removeItem(id) {
-    var self = this;
-    var items;
-    self.model.read(function(data) {
-        items = data;
-    });
+Controller.prototype.removeItem = function (id) {
+  var self = this;
+  var items;
+  self.model.read(function (data) {
+    items = data;
+  });
 
-    self.model.remove(id, function() {
-        self.view.render('removeItem', id);
-        console.log('Element with ID: ' + id + ' has been removed.');
-    });
-    self._filter();
-}
-
+  self.model.remove(id, function () {
+    self.view.render("removeItem", id);
+    console.log("Element with ID: " + id + " has been removed.");
+  });
+  self._filter();
+};
 ```
 
 <h4>
@@ -202,17 +212,16 @@ Controller.prototype.adddItem = function (title) {
 <p>Code amélioré :</p>
 
 ```javascript
-addItem(title) {
-    var self = this;
+Controller.prototype.adddItem = function (title) {
+  var self = this;
 
-    if (title.trim() !== '') {
-        self.model.create(title, function() {
-            self.view.render('clearNewTodo');
-            self._filter(true);
-        });
-    }
-}
-
+  if (title.trim() !== "") {
+    self.model.create(title, function () {
+      self.view.render("clearNewTodo");
+      self._filter(true);
+    });
+  }
+};
 ```
 
 <h5>
@@ -245,22 +254,22 @@ Store.prototype.find = function (query, callback) {
 <p>Code amélioré :</p>
 
 ```javascript
-find(query, callback) {
-    if (callback) {
-        var todos = JSON.parse(localStorage[this._dbName]).todos;
-        callback.call(
-            this,
-            todos.filter(function(todo) {
-                for (var q in query) {
-                    if (query[q] !== todo[q]) {
-                        return false;
-                    }
-                }
-                return true;
-            })
-        );
-    }
-}
+Store.prototype.find = function (query, callback) {
+  if (callback) {
+    var todos = JSON.parse(localStorage[this._dbName]).todos;
+    callback.call(
+      this,
+      todos.filter(function (todo) {
+        for (var q in query) {
+          if (query[q] !== todo[q]) {
+            return false;
+          }
+        }
+        return true;
+      })
+    );
+  }
+};
 ```
 
 <h5>
@@ -286,15 +295,15 @@ View.prototype._elementComplete = function (id, completed) {
 <p>Code amélioré :</p>
 
 ```javascript
-_elementComplete(id, completed) {
-    var listItem = qs('[data-id="' + id + '"]');
+View.prototype._elementComplete = function (id, completed) {
+  var listItem = qs('[data-id="' + id + '"]');
 
-    if (listItem) {
-        listItem.className = completed ? 'completed' : '';
-        // On définit la tâche comme terminée par défaut
-        qs('input', listItem).checked = completed;
-    }
-}
+  if (listItem) {
+    listItem.className = completed ? "completed" : "";
+    // On définit la tâche comme terminée par défaut
+    qs("input", listItem).checked = completed;
+  }
+};
 ```
 
 <h5>
@@ -324,18 +333,18 @@ View.prototype._editItem = function (id, title) {
 <p>Code amélioré :</p>
 
 ```javascript
-_editItem(id, title) {
-    var listItem = qs('[data-id="' + id + '"]');
+View.prototype._editItem = function (id, title) {
+  var listItem = qs('[data-id="' + id + '"]');
 
-    if (listItem) {
-        listItem.className = listItem.className + ' editing';
-        var input = document.createElement('input');
-        input.className = 'edit';
-        listItem.appendChild(input);
-        input.focus();
-        input.value = title;
-    }
-}
+  if (listItem) {
+    listItem.className = listItem.className + " editing";
+    var input = document.createElement("input");
+    input.className = "edit";
+    listItem.appendChild(input);
+    input.focus();
+    input.value = title;
+  }
+};
 ```
 
 <h5>
@@ -365,18 +374,18 @@ View.prototype._editItemDone = function (id, title) {
 <p>Code amélioré :</p>
 
 ```javascript
-_editItemDone(id, title) {
-    var listItem = qs('[data-id="' + id + '"]');
+View.prototype._editItemDone = function (id, title) {
+  var listItem = qs('[data-id="' + id + '"]');
 
-    if (listItem) {
-        var input = qs('input.edit', listItem);
-        listItem.removeChild(input);
-        listItem.className = listItem.className.replace('editing', '');
-        qsa('label', listItem).forEach(function(label) {
-            label.textContent = title;
-        });
-    }
-}
+  if (listItem) {
+    var input = qs("input.edit", listItem);
+    listItem.removeChild(input);
+    listItem.className = listItem.className.replace("editing", "");
+    qsa("label", listItem).forEach(function (label) {
+      label.textContent = title;
+    });
+  }
+};
 ```
 
 <h3>
