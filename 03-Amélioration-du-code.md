@@ -58,7 +58,7 @@
 
 <h3><a id="user-content-controllerjs---additem---faute-de-frappe" href="#controllerjs---additem---faute-de-frappe"></a><code>controller.js - addItem()</code> - Faute de frappe</h3>
 
-<p>Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode <code>addItem()</code> (<code>adddItem()</code>). Ce bug empêchait tout simplement la création de nouvelles tâches.</p>
+<p>Le premier bug corrigé correspondait à une faute de frappe sur le nom de la méthode <code>addItem()</code>. Ce bug empêchait tout simplement la création de nouvelles tâches.</p>
 
 ```javascript
 Controller.prototype.addItem = function (title) {
